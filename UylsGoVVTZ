@@ -1,0 +1,22 @@
+import random
+
+numbers = []
+for i in range(10):
+    numbers.append(random.randint(1, 100))
+
+print("List of random numbers:", numbers)
+
+maximum = max(numbers)
+minimum = min(numbers)
+
+print("Maximum number:", maximum)
+print("Minimum number:", minimum)
+
+average = sum(numbers) / len(numbers)
+print("Average number:", average)
+
+even_numbers = [num for num in numbers if num % 2 == 0]
+print("Even numbers:", even_numbers)
+
+odd_numbers = [num for num in numbers if num % 2 != 0]
+print("Odd numbers:", odd_numbers)
